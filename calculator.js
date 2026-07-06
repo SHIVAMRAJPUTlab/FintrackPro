@@ -49,4 +49,4 @@ function initCalculator() {
   });
 }
 
-// --- made by divyansh ---
+// --- made by Shivam Rsjput ---
