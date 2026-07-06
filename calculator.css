@@ -1,0 +1,148 @@
+/* --- Calculator --- */
+
+.calculator-layout {
+  padding: 2.5rem 0;
+}
+
+.calc-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.calc-card {
+  width: 100%;
+  max-width: 360px;
+  background: var(--bg-base);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.calc-display-wrapper {
+  padding: 1.5rem 1.5rem 1rem;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.calc-expression {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: right;
+  min-height: 1.2rem;
+  font-family: "Inter", monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-bottom: 0.25rem;
+}
+
+.calc-display {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: var(--text-main);
+  font-size: 2rem;
+  font-weight: 600;
+  font-family: "Inter", monospace;
+  text-align: right;
+  outline: none;
+  padding: 0;
+  letter-spacing: -0.02em;
+}
+
+.calc-display::placeholder {
+  color: var(--text-muted);
+}
+
+.calc-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.calc-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  font-size: 1.125rem;
+  font-weight: 500;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: 1px solid var(--border);
+  background: var(--bg-base);
+  color: var(--text-main);
+  user-select: none;
+  -webkit-user-select: none;
+  font-family: inherit;
+}
+
+.calc-btn:hover {
+  background: var(--bg-surface);
+  border-color: var(--border-hover);
+}
+
+.calc-btn:active {
+  transform: scale(0.95);
+}
+
+.calc-btn-num {
+  font-weight: 500;
+}
+
+.calc-btn-op {
+  color: var(--primary);
+  font-size: 1.25rem;
+}
+
+.calc-btn-op:hover {
+  background: color-mix(in srgb, var(--primary) 8%, var(--bg-base));
+}
+
+.calc-btn-clear {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.calc-btn-clear:hover {
+  background: color-mix(in srgb, var(--danger) 8%, var(--bg-base));
+  border-color: var(--danger-border);
+}
+
+.calc-btn-del {
+  font-size: 1.25rem;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calc-btn-del:hover {
+  background: var(--bg-surface);
+  border-color: var(--border-hover);
+}
+
+.calc-btn-eq {
+  background: var(--primary);
+  color: var(--primary-text);
+  border-color: var(--primary);
+  font-size: 1.5rem;
+}
+
+.calc-btn-eq:hover {
+  background: var(--primary);
+  color: var(--primary-text);
+  opacity: 0.9;
+  border-color: var(--primary);
+}
+
+.calc-btn-eq:active {
+  transform: scale(0.95);
+  opacity: 0.85;
+}
+
+/* --- made by divyansh --- */
